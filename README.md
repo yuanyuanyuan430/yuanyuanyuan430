@@ -1,35 +1,45 @@
 # 你好，我是 cliff / Hi, I’m cliff
 
-我专注于 Codex、AI Agent 工具、自动化工作流和证据驱动的产品交付。
+我做 Codex、AI Agent 工具和自动化工作流，交付时用代码、文档和验证结果说话。
 
-I focus on Codex, AI agent tooling, automation workflows, and evidence-led product delivery.
+I build Codex and AI agent tooling and automation workflows, and ship work backed by code, docs, and verification evidence.
 
-## 我在做什么 / What I work on
+## 公开项目 / Public projects
 
-- 设计和维护 Codex Skills、Agent 指令与渐进式上下文
-- Design and maintain Codex Skills, agent instructions, and progressive context
-- 构建本地自动化、工具连接和多 Agent 协作流程
-- Build local automation, tool integrations, and multi-agent workflows
-- 研究 AI 产品、开发者工具与真实工作流的结合方式
-- Explore how AI products and developer tools can work in real workflows
-- 用代码、文档、界面状态和验证结果交付可复核成果
-- Ship reproducible outcomes with code, documentation, UI state, and verification evidence
+下面的仓库都是已归档的公开版本，可以直接阅读和复用；后续维护在私有仓库里进行。
+
+These are archived public snapshots, free to read and reuse; ongoing work continues in private repositories.
+
+### Agent 协作 / Agent orchestration
+
+| 项目 | 做什么 |
+| --- | --- |
+| [codex-antigravity-bridge-cn](https://github.com/yuanyuanyuan430/codex-antigravity-bridge-cn) | Codex 与 Antigravity 之间的 AgentBridge，含 Skill、MCP 服务和安全配置模板 |
+| [cc-staff](https://github.com/yuanyuanyuan430/cc-staff) | 让 Codex 通过官方 Claude Code CLI 派发、收集和续跑子任务 |
+| [dsh-staff](https://github.com/yuanyuanyuan430/dsh-staff) | 让 Codex 调度 DeepSeek Harness，后台异步执行、断点续接 |
+| [codex-instruction-auditor](https://github.com/yuanyuanyuan430/codex-instruction-auditor) | 审计并精简 `AGENTS.md`、Skills 和 Prompt |
+
+### 工程技能 / Engineering skills
+
+| 项目 | 做什么 |
+| --- | --- |
+| [log-tracing-skill](https://github.com/yuanyuanyuan430/log-tracing-skill) | 全链路日志追踪（traceId + uid）：接入、审查、并发验证、按 trace 排查 |
+| [landerpilot-trae-mcp](https://github.com/yuanyuanyuan430/landerpilot-trae-mcp) | LanderPilot 的 Trae MCP 桥接：一条命令接入，云端代理加本地工具 |
+
+### 增长与内容 / Growth and content
+
+| 项目 | 做什么 |
+| --- | --- |
+| [ganhuo-geo-skill](https://github.com/yuanyuanyuan430/ganhuo-geo-skill) | 把旧文章、产品页和知识库改造成更容易被 AI 搜索引用的内容 |
+| [ganhuo-ai-discoverability](https://github.com/yuanyuanyuan430/ganhuo-ai-discoverability) | AI 搜索优化（GEO/AEO）：生成简报、`llms.txt` 和爬虫收录检查 |
+| [ganhuo-ai-growth-skills](https://github.com/yuanyuanyuan430/ganhuo-ai-growth-skills) | Reddit、SEO、联盟站和小语种增长技能合集 |
+| [ganhuo-ai-knowledge-commerce](https://github.com/yuanyuanyuan430/ganhuo-ai-knowledge-commerce) | 知识付费流水线：选题、知识库、公众号草稿到数据复盘 |
+| [ganhuo-ai-ip-quality](https://github.com/yuanyuanyuan430/ganhuo-ai-ip-quality) | 批量检测代理出口的 ASN、地区一致性和网络环境，输出排序表 |
+| [ganhuo-travel-lock](https://github.com/yuanyuanyuan430/ganhuo-travel-lock) | 中文旅行规划，实时核价并读回订单 |
+| [ganhuo-textbook-downloader](https://github.com/yuanyuanyuan430/ganhuo-textbook-downloader) | 按省份匹配版本，排序并下载 ChinaTextbook 教材 PDF |
 
 ## 我的工作原则 / How I work
 
-我会把“看起来完成了”和“确实完成了”区分开：先确认现状和范围，再做最小必要修改，最后检查实际运行状态。
+先确认现状和范围，再做最小必要修改，最后检查实际运行结果。“看起来完成了”和“确实完成了”是两回事。
 
-I distinguish “looks complete” from “is verified”: inspect the current state and scope first, make the smallest necessary change, then validate the real result.
-
-## 代表项目 / Featured project
-
-- [codex-instruction-auditor](https://github.com/yuanyuanyuan430/codex-instruction-auditor)：基于 OpenAI Developers 官方文章《Rethinking skills and prompts for GPT-6 Astra》的个人实现，用于审计和整理 Codex 的 `AGENTS.md`、Skills、Prompt 和失效链接。
-- [codex-instruction-auditor](https://github.com/yuanyuanyuan430/codex-instruction-auditor): a personal implementation inspired by OpenAI Developers’ [Rethinking skills and prompts for GPT-6 Astra](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra), for auditing Codex `AGENTS.md`, Skills, prompts, and broken links.
-
-## 关注领域 / Interests
-
-Codex · AI Agents · Prompt Engineering · Developer Tools · Automation · Evidence-led Delivery
-
-欢迎通过 GitHub Issues 或 Discussions 交流 Codex Skills、AI Agent 工具链和个人开发环境建设。
-
-Feel free to open an issue or discussion about Codex Skills, AI agent tooling, and personal developer environments.
+Inspect the current state first, make the smallest necessary change, then verify the real result. Looking done is not the same as being done.
