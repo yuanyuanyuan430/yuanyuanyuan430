@@ -1,45 +1,52 @@
 # 你好，我是 cliff / Hi, I’m cliff
 
-我做 Codex、AI Agent 工具和自动化工作流，交付时用代码、文档和验证结果说话。
+我给 Codex 和其他编程助手做协作工具，也写自动化脚本，把任务分派、结果核对和问题排查串起来。
 
-I build Codex and AI agent tooling and automation workflows, and ship work backed by code, docs, and verification evidence.
+I build tools for coordinating coding agents, checking their work, and tracing failures.
 
-## 公开项目 / Public projects
+[Agent 协作](#agents) · [工程工具](#engineering) · [搜索与内容](#content) · [实用工具](#utilities)
 
-下面的仓库都是已归档的公开版本，可以直接阅读和复用；后续维护在私有仓库里进行。
+这里收录了 **13 个公开归档项目**。使用代码前，请查看各仓库的许可说明。
 
-These are archived public snapshots, free to read and reuse; ongoing work continues in private repositories.
+These 13 repositories are archived snapshots. Check each repository’s license before reusing code.
 
-### Agent 协作 / Agent orchestration
+<a name="agents"></a>
 
-| 项目 | 做什么 |
+## Agent 协作 / Agent orchestration
+
+| 项目 | 用途 |
 | --- | --- |
-| [codex-antigravity-bridge-cn](https://github.com/yuanyuanyuan430/codex-antigravity-bridge-cn) | Codex 与 Antigravity 之间的 AgentBridge，含 Skill、MCP 服务和安全配置模板 |
-| [cc-staff](https://github.com/yuanyuanyuan430/cc-staff) | 让 Codex 通过官方 Claude Code CLI 派发、收集和续跑子任务 |
-| [dsh-staff](https://github.com/yuanyuanyuan430/dsh-staff) | 让 Codex 调度 DeepSeek Harness，后台异步执行、断点续接 |
-| [codex-instruction-auditor](https://github.com/yuanyuanyuan430/codex-instruction-auditor) | 审计并精简 `AGENTS.md`、Skills 和 Prompt |
+| [codex-antigravity-bridge-cn](https://github.com/yuanyuanyuan430/codex-antigravity-bridge-cn) | 在 Codex 和 Antigravity 之间传递任务，附 Skill、MCP 服务和配置模板。 |
+| [cc-staff](https://github.com/yuanyuanyuan430/cc-staff) | 通过 Claude Code CLI 派发子任务、收集结果、继续上次的工作。 |
+| [dsh-staff](https://github.com/yuanyuanyuan430/dsh-staff) | 让 Codex 调用 DeepSeek Harness，在后台执行任务并从断点继续。 |
 
-### 工程技能 / Engineering skills
+<a name="engineering"></a>
 
-| 项目 | 做什么 |
+## 工程工具 / Engineering
+
+| 项目 | 用途 |
 | --- | --- |
-| [log-tracing-skill](https://github.com/yuanyuanyuan430/log-tracing-skill) | 全链路日志追踪（traceId + uid）：接入、审查、并发验证、按 trace 排查 |
-| [landerpilot-trae-mcp](https://github.com/yuanyuanyuan430/landerpilot-trae-mcp) | LanderPilot 的 Trae MCP 桥接：一条命令接入，云端代理加本地工具 |
+| [codex-instruction-auditor](https://github.com/yuanyuanyuan430/codex-instruction-auditor) | 检查并精简 `AGENTS.md`、Skills 和提示词。 |
+| [log-tracing-skill](https://github.com/yuanyuanyuan430/log-tracing-skill) | 通过 `traceId` 和 `uid` 串起日志，追踪一次请求经过的服务。 |
+| [landerpilot-trae-mcp](https://github.com/yuanyuanyuan430/landerpilot-trae-mcp) | 从 Trae 接入 LanderPilot 的云端代理和本地工具。 |
 
-### 增长与内容 / Growth and content
+<a name="content"></a>
 
-| 项目 | 做什么 |
+## 搜索与内容 / Search and content
+
+| 项目 | 用途 |
 | --- | --- |
-| [ganhuo-geo-skill](https://github.com/yuanyuanyuan430/ganhuo-geo-skill) | 把旧文章、产品页和知识库改造成更容易被 AI 搜索引用的内容 |
-| [ganhuo-ai-discoverability](https://github.com/yuanyuanyuan430/ganhuo-ai-discoverability) | AI 搜索优化（GEO/AEO）：生成简报、`llms.txt` 和爬虫收录检查 |
-| [ganhuo-ai-growth-skills](https://github.com/yuanyuanyuan430/ganhuo-ai-growth-skills) | Reddit、SEO、联盟站和小语种增长技能合集 |
-| [ganhuo-ai-knowledge-commerce](https://github.com/yuanyuanyuan430/ganhuo-ai-knowledge-commerce) | 知识付费流水线：选题、知识库、公众号草稿到数据复盘 |
-| [ganhuo-ai-ip-quality](https://github.com/yuanyuanyuan430/ganhuo-ai-ip-quality) | 批量检测代理出口的 ASN、地区一致性和网络环境，输出排序表 |
-| [ganhuo-travel-lock](https://github.com/yuanyuanyuan430/ganhuo-travel-lock) | 中文旅行规划，实时核价并读回订单 |
-| [ganhuo-textbook-downloader](https://github.com/yuanyuanyuan430/ganhuo-textbook-downloader) | 按省份匹配版本，排序并下载 ChinaTextbook 教材 PDF |
+| [ganhuo-geo-skill](https://github.com/yuanyuanyuan430/ganhuo-geo-skill) | 整理文章、产品页和知识库，让搜索工具更容易引用原文。 |
+| [ganhuo-ai-discoverability](https://github.com/yuanyuanyuan430/ganhuo-ai-discoverability) | 检查爬虫收录情况，生成简报和 `llms.txt`。 |
+| [ganhuo-ai-growth-skills](https://github.com/yuanyuanyuan430/ganhuo-ai-growth-skills) | 提供 Reddit、SEO、联盟站和多语言增长相关的技能。 |
+| [ganhuo-ai-knowledge-commerce](https://github.com/yuanyuanyuan430/ganhuo-ai-knowledge-commerce) | 管理知识付费内容的选题、资料整理、发布和数据复盘。 |
 
-## 我的工作原则 / How I work
+<a name="utilities"></a>
 
-先确认现状和范围，再做最小必要修改，最后检查实际运行结果。“看起来完成了”和“确实完成了”是两回事。
+## 实用工具 / Utilities
 
-Inspect the current state first, make the smallest necessary change, then verify the real result. Looking done is not the same as being done.
+| 项目 | 用途 |
+| --- | --- |
+| [ganhuo-ai-ip-quality](https://github.com/yuanyuanyuan430/ganhuo-ai-ip-quality) | 汇总网络出口的 ASN、地区和网络环境信息。 |
+| [ganhuo-travel-lock](https://github.com/yuanyuanyuan430/ganhuo-travel-lock) | 用中文规划行程、核对实时价格和订单。 |
+| [ganhuo-textbook-downloader](https://github.com/yuanyuanyuan430/ganhuo-textbook-downloader) | 按省份匹配 ChinaTextbook 教材版本，下载 PDF。 |
